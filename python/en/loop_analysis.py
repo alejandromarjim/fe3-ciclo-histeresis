@@ -10,7 +10,9 @@ import matplotlib.pyplot as plt
 # Looks for ciclo.csv (your data) and, if missing, the simulated data
 fichero = None
 for nombre in ['ciclo.csv', 'ciclo_ejemplo.csv']:
-    for carpeta in ['.', '..', os.path.join('..', '..')]:
+    for carpeta in ['.', '..', os.path.join('..', 'datos'),
+                    os.path.join('..', '..'),
+                    os.path.join('..', '..', 'datos')]:
         ruta = os.path.join(carpeta, nombre)
         if fichero is None and os.path.exists(ruta):
             fichero = ruta
